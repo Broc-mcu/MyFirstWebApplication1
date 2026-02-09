@@ -24,7 +24,6 @@
 /Users/broc.cuartas/RiderProjects/MyFirstWebApplication1/MyFirstWebApplication1/obj/Debug/net10.0/scopedcss/projectbundle/MyFirstWebApplication1.bundle.scp.css
 /Users/broc.cuartas/RiderProjects/MyFirstWebApplication1/MyFirstWebApplication1/obj/Debug/net10.0/compressed/vwbd4brwkt-{0}-lugek5hnai-lugek5hnai.gz
 /Users/broc.cuartas/RiderProjects/MyFirstWebApplication1/MyFirstWebApplication1/obj/Debug/net10.0/compressed/6xlkxcwk2d-{0}-61n19gt1b8-61n19gt1b8.gz
-/Users/broc.cuartas/RiderProjects/MyFirstWebApplication1/MyFirstWebApplication1/obj/Debug/net10.0/compressed/hy9tbbywbf-{0}-fr7q2aak1r-fr7q2aak1r.gz
 /Users/broc.cuartas/RiderProjects/MyFirstWebApplication1/MyFirstWebApplication1/obj/Debug/net10.0/compressed/4oiywojvsd-{0}-bqjiyaj88i-bqjiyaj88i.gz
 /Users/broc.cuartas/RiderProjects/MyFirstWebApplication1/MyFirstWebApplication1/obj/Debug/net10.0/compressed/mm8fjuldqn-{0}-c2jlpeoesf-c2jlpeoesf.gz
 /Users/broc.cuartas/RiderProjects/MyFirstWebApplication1/MyFirstWebApplication1/obj/Debug/net10.0/compressed/ysnrm2ypk0-{0}-erw9l3u2r3-erw9l3u2r3.gz
@@ -96,4 +95,5 @@
 /Users/broc.cuartas/RiderProjects/MyFirstWebApplication1/MyFirstWebApplication1/obj/Debug/net10.0/MyFirstWebApplication1.pdb
 /Users/broc.cuartas/RiderProjects/MyFirstWebApplication1/MyFirstWebApplication1/obj/Debug/net10.0/MyFirstWebApplication1.genruntimeconfig.cache
 /Users/broc.cuartas/RiderProjects/MyFirstWebApplication1/MyFirstWebApplication1/obj/Debug/net10.0/ref/MyFirstWebApplication1.dll
-/Users/broc.cuartas/RiderProjects/MyFirstWebApplication1/MyFirstWebApplication1/obj/Debug/net10.0/compressed/ebgobqpc8c-{0}-kncxa86wrw-kncxa86wrw.gz
+/Users/broc.cuartas/RiderProjects/MyFirstWebApplication1/MyFirstWebApplication1/obj/Debug/net10.0/compressed/ebgobqpc8c-{0}-f7wmedqiwd-f7wmedqiwd.gz
+/Users/broc.cuartas/RiderProjects/MyFirstWebApplication1/MyFirstWebApplication1/obj/Debug/net10.0/compressed/hy9tbbywbf-{0}-3r8b2a0bt1-3r8b2a0bt1.gz
