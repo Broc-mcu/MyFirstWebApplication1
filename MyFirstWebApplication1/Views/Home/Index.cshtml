@@ -1,8 +1,23 @@
-﻿@{
-    ViewData["Title"] = "Home Page";
+@{
+    ViewData["Title"] = "Home";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="text-center mb-4">
+    <h1 class="display-4">Welcome to Snowboarding with Broc</h1>
+    <p class="lead">Learn the sport I love with me. </p>
+</div>
+
+<div class="row mb-4">
+    <div class="col-md-6 mb-3">
+        <img src="https://images.unsplash.com/photo-1519904981063-b0cf448d479e?w=600&h=400&fit=crop" alt="Snowboarder on mountain" class="img-fluid rounded shadow"/>
+    </div>
+    <div class="col-md-6 mb-3">
+        <img src="https://images.unsplash.com/photo-1605540436563-5bca919ae766?w=600&h=400&fit=crop" alt="Snowboard in powder" class="img-fluid rounded shadow"/>
+    </div>
+</div>
+
+<div class="mb-4">
+    <p>Snowboarding has been one of my favorite hobbies for years. However, in these last recent years, I have not been able to go because of the lack of good, quality snow and price.</p>
+    <p>I got into the sport when I was 8 years old, and have been doing it ever since.</p>
+    <p>If you’re curious about learning or improving your riding, I offer tutoring so you can build a solid foundation and stay safe on the hill. Use the <a asp-controller="Home" asp-action="Calculator">Tutor Calculator</a> to see how much it would cost for the hours you need.</p>
 </div>
